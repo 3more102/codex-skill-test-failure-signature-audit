@@ -1,0 +1,13 @@
+ab4aba3ee30c286700d6be8f3ff7e074fe7facd54668ed71f89288db1ac93ab3  ./.agents/skills/test-failure-signature-audit/SKILL.md
+b6412d71eaa50d067486cc15de193d6324b293de78e5fcea20182968c28345de  ./.agents/skills/test-failure-signature-audit/agents/openai.yaml
+f7e45e20a5994970be83d4fc9a84592a2a331fbca27ac191d12567ffb15b0a9c  ./.agents/skills/test-failure-signature-audit/references/schema.md
+aebe2884f536a8b898f41e33745e91990cabdf1407a523a6623303bbfccf707d  ./.agents/skills/test-failure-signature-audit/scripts/audit.py
+cf7fc87db825e9bd528cb8831a9d907bb495710ffa7d79d61b6b5e18f856f012  ./README.md
+9c35a729b1b71c47b701c661573b9b00d18ab18a917e1f5cca1c39ba6b698222  ./evidence/changed.json
+27d8249d222114ed44319b17cefe65d22b1a26fa1dec164f46b67f0792f68581  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/official-validator.txt
+2beb04e53e67a0776ee69cbff7218d67eea036c69dd1ac7b24144b1b001b8018  ./evidence/same.json
+9e711ff7e4527f5f0312fdb4be8b01685cdcb1193bd720fb8e82d4d2a5165997  ./examples/baseline.json
+3eebb93ac1c48040d3fafe453faaf9a20d71f42740a390ce01d2d27a2105d272  ./examples/current-changed.json
+3954fbeb1a60c94007453fd82683373d9b146676f20a3ac8b9918919ead6c6ed  ./examples/current-same.json
+7997f963c72e7ed1d70fc9ce8eaf67db43339d35fdbd2a096424c27de97b2b5e  ./tests/test_cli.py

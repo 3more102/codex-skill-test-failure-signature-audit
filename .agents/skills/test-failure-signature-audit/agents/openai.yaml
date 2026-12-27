@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Failure Signature Audit"
+  short_description: "Compare normalized failure signatures and affected tests"
+  default_prompt: "Use $test-failure-signature-audit to cluster these two normalized failure inventories and identify observed changes."

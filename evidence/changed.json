@@ -1,0 +1,99 @@
+{
+  "cohorts": {
+    "baseline": {
+      "declared_runs": 2,
+      "distinct_failing_tests": 3,
+      "distinct_signatures": 2,
+      "failure_events": 4
+    },
+    "current": {
+      "declared_runs": 2,
+      "distinct_failing_tests": 3,
+      "distinct_signatures": 2,
+      "failure_events": 4
+    }
+  },
+  "distinct_failing_tests_baseline_only": 1,
+  "distinct_failing_tests_current_only": 1,
+  "distinct_failing_tests_observed_both": 2,
+  "groups": [
+    {
+      "baseline": {
+        "distinct_runs": 2,
+        "distinct_tests": 2,
+        "events": 3,
+        "first_failure_rows": [
+          1,
+          2,
+          3
+        ],
+        "witness_rows_omitted": 0
+      },
+      "current": {
+        "distinct_runs": 2,
+        "distinct_tests": 2,
+        "events": 3,
+        "first_failure_rows": [
+          1,
+          2,
+          4
+        ],
+        "witness_rows_omitted": 0
+      },
+      "status": "observed_in_both",
+      "tests_observed_baseline_only": 1,
+      "tests_observed_both": 1,
+      "tests_observed_current_only": 1
+    },
+    {
+      "baseline": {
+        "distinct_runs": 1,
+        "distinct_tests": 1,
+        "events": 1,
+        "first_failure_rows": [
+          4
+        ],
+        "witness_rows_omitted": 0
+      },
+      "current": {
+        "distinct_runs": 0,
+        "distinct_tests": 0,
+        "events": 0,
+        "first_failure_rows": [],
+        "witness_rows_omitted": 0
+      },
+      "status": "not_observed_current",
+      "tests_observed_baseline_only": 1,
+      "tests_observed_both": 0,
+      "tests_observed_current_only": 0
+    },
+    {
+      "baseline": {
+        "distinct_runs": 0,
+        "distinct_tests": 0,
+        "events": 0,
+        "first_failure_rows": [],
+        "witness_rows_omitted": 0
+      },
+      "current": {
+        "distinct_runs": 1,
+        "distinct_tests": 1,
+        "events": 1,
+        "first_failure_rows": [
+          3
+        ],
+        "witness_rows_omitted": 0
+      },
+      "status": "newly_observed",
+      "tests_observed_baseline_only": 0,
+      "tests_observed_both": 0,
+      "tests_observed_current_only": 1
+    }
+  ],
+  "newly_observed_signatures": 1,
+  "not_observed_current_signatures": 1,
+  "scope": "failure-only observation comparison, not failure rate or cause",
+  "shared_signatures_with_changed_affected_test_sets": 1,
+  "signatures_observed_in_both": 1,
+  "status": "OBSERVED_CHANGES"
+}

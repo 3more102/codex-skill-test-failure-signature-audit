@@ -1,0 +1,54 @@
+test_absent_only (test_cli.AuditTests.test_absent_only) ... ok
+test_bad_json (test_cli.AuditTests.test_bad_json) ... ok
+test_bad_utf8 (test_cli.AuditTests.test_bad_utf8) ... ok
+test_case_sensitive_signature (test_cli.AuditTests.test_case_sensitive_signature) ... ok
+test_changed_affected_sets_only (test_cli.AuditTests.test_changed_affected_sets_only) ... ok
+test_changed_sample (test_cli.AuditTests.test_changed_sample) ... ok
+test_class_distinguishes_same_signature (test_cli.AuditTests.test_class_distinguishes_same_signature) ... ok
+test_context_configuration_mismatch (test_cli.AuditTests.test_context_configuration_mismatch) ... ok
+test_context_method_mismatch (test_cli.AuditTests.test_context_method_mismatch) ... ok
+test_context_project_mismatch (test_cli.AuditTests.test_context_project_mismatch) ... ok
+test_context_suite_mismatch (test_cli.AuditTests.test_context_suite_mismatch) ... ok
+test_control_rejected (test_cli.AuditTests.test_control_rejected) ... ok
+test_disjoint_declared_runs_required (test_cli.AuditTests.test_disjoint_declared_runs_required) ... ok
+test_distinct_tests_across_groups_total (test_cli.AuditTests.test_distinct_tests_across_groups_total) ... ok
+test_duplicate_event_same_signature_rejected (test_cli.AuditTests.test_duplicate_event_same_signature_rejected) ... ok
+test_duplicate_json_field (test_cli.AuditTests.test_duplicate_json_field) ... ok
+test_duplicate_run_rejected (test_cli.AuditTests.test_duplicate_run_rejected) ... ok
+test_duplicate_run_test_different_class_rejected (test_cli.AuditTests.test_duplicate_run_test_different_class_rejected) ... ok
+test_duplicate_run_test_different_signature_rejected (test_cli.AuditTests.test_duplicate_run_test_different_signature_rejected) ... ok
+test_empty_runs_rejected (test_cli.AuditTests.test_empty_runs_rejected) ... ok
+test_empty_token_rejected (test_cli.AuditTests.test_empty_token_rejected) ... ok
+test_group_bound_rejected (test_cli.AuditTests.test_group_bound_rejected) ... ok
+test_input_labels_not_emitted (test_cli.AuditTests.test_input_labels_not_emitted) ... ok
+test_invalid_no_partial_output (test_cli.AuditTests.test_invalid_no_partial_output) ... ok
+test_missing_field_rejected (test_cli.AuditTests.test_missing_field_rejected) ... ok
+test_missing_path (test_cli.AuditTests.test_missing_path) ... ok
+test_new_only (test_cli.AuditTests.test_new_only) ... ok
+test_nonfinite_json (test_cli.AuditTests.test_nonfinite_json) ... ok
+test_nonstring_token_rejected (test_cli.AuditTests.test_nonstring_token_rejected) ... ok
+test_random_against_independent_oracle (test_cli.AuditTests.test_random_against_independent_oracle) ... ok
+test_repeat_deterministic (test_cli.AuditTests.test_repeat_deterministic) ... ok
+test_row_bound_rejected (test_cli.AuditTests.test_row_bound_rejected) ... ok
+test_run_bound_rejected (test_cli.AuditTests.test_run_bound_rejected) ... ok
+test_same_sets_different_counts (test_cli.AuditTests.test_same_sets_different_counts) ... ok
+test_same_test_different_signature_across_runs (test_cli.AuditTests.test_same_test_different_signature_across_runs) ... ok
+test_same_test_multiple_runs_not_duplicate (test_cli.AuditTests.test_same_test_multiple_runs_not_duplicate) ... ok
+test_size_bound_rejected (test_cli.AuditTests.test_size_bound_rejected) ... ok
+test_surrogate_rejected (test_cli.AuditTests.test_surrogate_rejected) ... ok
+test_symlink_rejected (test_cli.AuditTests.test_symlink_rejected) ... ok
+test_test_id_exact_unicode_no_normalization (test_cli.AuditTests.test_test_id_exact_unicode_no_normalization) ... ok
+test_token_length_rejected (test_cli.AuditTests.test_token_length_rejected) ... ok
+test_unicode_whitespace_rejected (test_cli.AuditTests.test_unicode_whitespace_rejected) ... ok
+test_unknown_field_rejected (test_cli.AuditTests.test_unknown_field_rejected) ... ok
+test_unknown_run_rejected (test_cli.AuditTests.test_unknown_run_rejected) ... ok
+test_unknown_schema_rejected (test_cli.AuditTests.test_unknown_schema_rejected) ... ok
+test_witness_bound (test_cli.AuditTests.test_witness_bound) ... ok
+test_zero_baseline_events_new (test_cli.AuditTests.test_zero_baseline_events_new) ... ok
+test_zero_current_events_absence_not_fix (test_cli.AuditTests.test_zero_current_events_absence_not_fix) ... ok
+test_zero_events_both_review (test_cli.AuditTests.test_zero_events_both_review) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 3.793s
+
+OK

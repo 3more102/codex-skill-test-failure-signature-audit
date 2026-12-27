@@ -1,0 +1,32 @@
+{
+  "schema": "failure-signatures-v1",
+  "context": {
+    "project": "demo",
+    "suite": "unit",
+    "configuration": "fixture",
+    "signature_method": "manual-v1"
+  },
+  "runs": [
+    "s1"
+  ],
+  "failures": [
+    {
+      "run_id": "s1",
+      "test_id": "render-a",
+      "failure_class": "exception",
+      "signature": "B"
+    },
+    {
+      "run_id": "s1",
+      "test_id": "parser-b",
+      "failure_class": "assertion",
+      "signature": "A"
+    },
+    {
+      "run_id": "s1",
+      "test_id": "parser-a",
+      "failure_class": "assertion",
+      "signature": "A"
+    }
+  ]
+}

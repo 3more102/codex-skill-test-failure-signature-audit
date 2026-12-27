@@ -1,0 +1,78 @@
+{
+  "cohorts": {
+    "baseline": {
+      "declared_runs": 2,
+      "distinct_failing_tests": 3,
+      "distinct_signatures": 2,
+      "failure_events": 4
+    },
+    "current": {
+      "declared_runs": 1,
+      "distinct_failing_tests": 3,
+      "distinct_signatures": 2,
+      "failure_events": 3
+    }
+  },
+  "distinct_failing_tests_baseline_only": 0,
+  "distinct_failing_tests_current_only": 0,
+  "distinct_failing_tests_observed_both": 3,
+  "groups": [
+    {
+      "baseline": {
+        "distinct_runs": 2,
+        "distinct_tests": 2,
+        "events": 3,
+        "first_failure_rows": [
+          1,
+          2,
+          3
+        ],
+        "witness_rows_omitted": 0
+      },
+      "current": {
+        "distinct_runs": 1,
+        "distinct_tests": 2,
+        "events": 2,
+        "first_failure_rows": [
+          2,
+          3
+        ],
+        "witness_rows_omitted": 0
+      },
+      "status": "observed_in_both",
+      "tests_observed_baseline_only": 0,
+      "tests_observed_both": 2,
+      "tests_observed_current_only": 0
+    },
+    {
+      "baseline": {
+        "distinct_runs": 1,
+        "distinct_tests": 1,
+        "events": 1,
+        "first_failure_rows": [
+          4
+        ],
+        "witness_rows_omitted": 0
+      },
+      "current": {
+        "distinct_runs": 1,
+        "distinct_tests": 1,
+        "events": 1,
+        "first_failure_rows": [
+          1
+        ],
+        "witness_rows_omitted": 0
+      },
+      "status": "observed_in_both",
+      "tests_observed_baseline_only": 0,
+      "tests_observed_both": 1,
+      "tests_observed_current_only": 0
+    }
+  ],
+  "newly_observed_signatures": 0,
+  "not_observed_current_signatures": 0,
+  "scope": "failure-only observation comparison, not failure rate or cause",
+  "shared_signatures_with_changed_affected_test_sets": 0,
+  "signatures_observed_in_both": 2,
+  "status": "SAME_SIGNATURE_AND_TEST_SETS"
+}
